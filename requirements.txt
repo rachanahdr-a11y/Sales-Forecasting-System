@@ -1,0 +1,12 @@
+
+%%writefile ../requirements.txt
+
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+statsmodels
+openpyxl
+joblib
+streamlit
